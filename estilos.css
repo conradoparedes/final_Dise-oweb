@@ -1,0 +1,247 @@
+
+.error-box{
+    font-size: 30; 
+}
+
+.relleno{
+    margin-top: 15px;
+}
+
+h4{
+    text-align: center;
+    font-size: 30px;
+    margin-top: 15px;
+}
+
+.boton{
+    padding: 20p;
+    font-family: 'Montserrat', sans-serif;
+    margin-top: 8px
+    
+}
+
+.momentos{
+    box-shadow: #0f0065 10px 10px 
+}
+
+.imagen{
+    margin-top: 15px;
+    box-shadow: #0f0065 10px 10px 
+    
+}
+
+*{
+box-sizing: border-box;
+margin: 0;
+padding: 0;
+}
+
+a{
+    color: #fff;
+}
+.sombraverde{
+    font-size: 30px;
+}
+
+.contacto{
+    background-image: url(./../css/Imagenes/contacto.jpg);
+    background-size: cover;
+    background-attachment:fixed;
+}
+
+.inicio{
+    background-image: url(./../css/Imagenes/Inicio.jpg);
+    background-size: cover;
+    background-attachment:fixed;
+}
+
+.personajes{
+    background-image: url(./../css/Imagenes/personajes.jpg);
+    background-size: cover;
+    background-attachment:fixed;
+
+}
+
+.momentos{
+    background-image: url(./../css/Imagenes/Momentos.jpg);
+    background-size: cover;
+    background-attachment:fixed;
+
+}
+
+.visitanos{
+    background-image: url(./../css/Imagenes/Pagina\ error.jpg);
+    background-size: cover;
+    background-attachment:fixed;
+
+}
+body{
+    font-family: 'Montserrat', sans-serif;
+    color: #000000;
+    min-height: 100vh;
+    display:flex;
+    flex-direction: column;
+    
+}
+main{
+flex: auto;
+}
+
+/* PRODUCTORES */
+.productores figcaption{
+    padding: 20px;
+}
+
+.imagenproductores{
+    box-shadow: #0f0065 10px 10px 
+}
+
+.productores figure{
+    width: 20%;
+}
+.productores{
+    display: flex;
+    justify-content: center;
+    gap: 10%;
+    padding: 20px
+
+}
+
+/* HEADER */
+
+.sinopsis{
+    padding: 20px ;
+    background-color: #f2a8a08e;
+    font-size: 20px;
+    margin-top: 20px
+}
+header{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: #c62828; /* rojo estilo logo */
+    padding: 10px 15px;
+    color: #fff;
+}
+
+h3{
+    display: flex;
+    justify-content: center;
+}
+
+/* SECCIÓN PROTAGONISTAS */
+.protagonistas{
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    padding: 5px;
+    text-align: center;
+    background-color: #f2a8a0bd;
+    margin-top: 10px;
+}
+.tabla{
+    margin-top: 50px;
+}
+
+.protagonistas figure{
+    background: #0d47a1; /* azul oscuro */
+    border-radius: 10px;
+    padding: 10px;
+    margin: 15%;
+    color: #fff;
+}
+
+/* TITULOS */
+h2{
+    text-align: center;
+    color: #000000;
+}
+
+/* INICIO */
+.inicio{
+    text-align: center;
+}
+h3{
+    text-align: center;
+}
+/* GALERÍA */
+
+
+.galeria{
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    padding: 15px;
+    text-align: center;
+}
+
+
+/* FOOTER */
+.footer-tbbt {
+    background: #c62828;
+    color: #fff;
+    padding: 30px 0;
+    font-family: "Montserrat", sans-serif;
+    margin-top: 40px;
+}
+
+.footer-contenedor {
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+    max-width: 1100px;
+    margin: auto;
+    text-align: left;
+}
+
+.footer-tbbt h3,
+.footer-tbbt h4 {
+    margin-bottom: 12px;
+    color: #ffffff;
+}
+
+/* FORMULARIO */
+form, .enviar {
+    background-color: #09357a;
+    width: 90%;
+    max-width: 1000px;
+    margin: 0 auto;
+}
+fieldset{
+    display: flex;
+    flex-direction: column;
+    font-size: 2rem;
+    
+}
+.relleno, input{
+    padding: 15px;
+}
+label {
+    font-weight: bold;
+    color: #000000;
+}
+
+
+/* PÁGINA DE ERROR */
+.error-box {
+    max-width: 400px;
+    margin: 80px auto;
+    padding: 20px;
+    text-align: center;
+    border-radius: 6px;
+    background: #f2a8a0af;
+    color: #222;
+}
+
+/* Botón volver */
+.volver-btn {
+    display: inline-block;
+    margin-top: 15px;
+    padding: 8px 15px;
+    background-color: #0d47a1;
+    color: white;
+    text-decoration: none;
+    border-radius: 4px;
+}
+
+.volver-btn:hover {
+    background-color: #09357a;
+}
